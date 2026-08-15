@@ -7,8 +7,8 @@ Ait Native is an agent-first, language-neutral workflow for verified repository 
 - [Official site](https://ait-native.dev/)
 - [Local quickstart](https://ait-native.dev/local-quickstart/)
 - [Technical Documentation](https://ait-native.dev/technical/)
-- [Download the RC.5 technical guide (PDF)](https://ait-native.dev/downloads/ait-native-technical-documentation-v1.0.0-rc.5.pdf)
-- [v1.0.0-rc.5 release](https://github.com/weita2026/ait-native/releases/tag/v1.0.0-rc.5)
+- [Download the RC.6 technical guide (PDF)](https://ait-native.dev/downloads/ait-native-technical-documentation-v1.0.0-rc.6.pdf)
+- [v1.0.0-rc.6 release](https://github.com/weita2026/ait-native/releases/tag/v1.0.0-rc.6)
 - [Repository README](https://github.com/weita2026/ait-native#readme)
 
 ## Where content lives
